@@ -1,0 +1,54 @@
+{
+  "name": "dsh-chat-plus",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 的中文聊天增强预设「聊天+」：聊天优先、不主动开工，带文件/终端/联网工具、会话文件夹和模型身份/二创昵称工具。",
+  "type": "module",
+  "license": "MIT",
+  "author": "NikolayCoco",
+  "contributors": [
+    { "name": "DeepSeek (AI assistant)" }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NikolayCoco/dsh-chat-plus.git"
+  },
+  "homepage": "https://github.com/NikolayCoco/dsh-chat-plus",
+  "bugs": {
+    "url": "https://github.com/NikolayCoco/dsh-chat-plus/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "chat",
+    "preset"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./model-identity": "./lib/model-identity.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "docs",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.1",
+    "@deepseek-ai/schemastery": "~3.20.0"
+  }
+}

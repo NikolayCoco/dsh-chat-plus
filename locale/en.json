@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Chat+",
+    "description": "A Chinese chat-first preset for DeepSeek Harness with per-Session folders and a model identity fan-persona tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}
